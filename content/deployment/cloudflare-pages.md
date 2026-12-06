@@ -26,4 +26,4 @@ Set the Pages build system to v3 or set `GO_VERSION` to `1.24.3`; vaw requires G
 
 The command does not set `site.base_url`, so vaw omits the sitemap and RSS feed. Add a `VAW_BASE_URL` value when the canonical production URL is known. Preview deployments are public unless you restrict access in Cloudflare.
 
-The command and output have been tested locally. When vaw publishes a stable release, you can pin it in the command, for example `go run github.com/aancw/vaw@v0.1.0`. An actual Pages deployment has not been verified from this repository.
+The build command has been verified on the `vaw-wiki` Pages project, including publishing the generated `dist/` output. A newly pushed vaw commit may take a little time to appear through Go's module services; if a build downloads an older pseudo-version, retry after the metadata updates. When vaw publishes a stable release, you can pin it in the command, for example `go run github.com/aancw/vaw@v0.1.0`.
