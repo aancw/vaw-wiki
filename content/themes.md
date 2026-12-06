@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Themes and templates
 ---
 
 # Themes and templates

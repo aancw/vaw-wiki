@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Local validation record
 ---
 
 # Local validation record

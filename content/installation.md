@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Installation and release pins
 ---
 
 # Installation and release pins

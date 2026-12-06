@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Getting started
 ---
 
 # Getting started

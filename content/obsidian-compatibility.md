@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Obsidian compatibility
 ---
 
 # Obsidian compatibility

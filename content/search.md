@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Static search
 slug: static-search
 ---
 

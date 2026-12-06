@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Cloudflare Workers
 ---
 
 # Workers Static Assets

@@ -1,5 +1,6 @@
 ---
 publish: true
+title: GitHub Pages
 ---
 
 # GitHub Pages

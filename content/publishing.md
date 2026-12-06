@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Publishing safely
 ---
 
 # Publishing safely

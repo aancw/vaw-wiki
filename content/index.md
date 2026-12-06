@@ -1,5 +1,5 @@
 ---
-title: vaw documentation
+title: VAW documentation
 description: Guides for installing, configuring, and publishing with vaw.
 publish: true
 tags: [vaw, documentation]

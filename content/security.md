@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Security model
 ---
 
 # Security model
