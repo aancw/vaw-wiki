@@ -1,0 +1,13 @@
+site:
+  title: vaw Wiki
+  description: Documentation for the vaw static site generator.
+  language: en
+content:
+  directory: content
+  include: ["**/*.md"]
+output:
+  directory: dist
+publishing:
+  mode: explicit
+  frontmatter_key: publish
+  strict: true
