@@ -20,7 +20,7 @@ Use these settings:
 | Build output directory | `dist` |
 | Root directory | `/` or blank |
 
-Set `GOPROXY=direct` in the Pages build environment so `@latest` resolves from the vaw GitHub repository. The command reads the site title, vault path, and output path from `vaw.yaml`; it needs no flags. The output directory `dist/` is separate from the source vault. Pages creates it during the build, so generated files are not committed to the repository.
+The command reads the site title, vault path, and output path from `vaw.yaml`; it needs no flags or extra environment variables. Go resolves `@latest` through its module services, whose metadata may take a little time to reflect a newly pushed commit. If a deployment immediately after a vaw update downloads an older pseudo-version, retry after the module metadata has refreshed. The output directory `dist/` is separate from the source vault. Pages creates it during the build, so generated files are not committed to the repository.
 
 Set the Pages build system to v3 or set `GO_VERSION` to `1.24.3`; vaw requires Go 1.24 or newer. Check Cloudflare's [build image documentation](https://developers.cloudflare.com/pages/configuration/build-image/) for current versions.
 
